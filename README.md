@@ -1,8 +1,18 @@
-# Data for PRL_v77m-ktrn
+# Research Data for PRL v77m-ktrn
 
-The supporting data of this paper are available in the following ZIP archive:
+Research data associated with:
 
-**[Download data.zip](https://github.com/yfy261211/data_PRL_v77m-ktrn/releases/download/Data/data.zip)**
+**Anomalous lattice softening driven by hidden criticality in high-pressure bcc ice**
+
+Yifeng Yao and Kenji Mochizuki
+
+Physical Review Letters
+
+DOI: [10.1103/v77m-ktrn](https://doi.org/10.1103/v77m-ktrn)
+
+## Data download
+
+[Download data.zip](https://github.com/yfy261211/data_PRL_v77m-ktrn/releases/download/Data/data.zip)
 
 ## Data description
 
